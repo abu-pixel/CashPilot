@@ -8,6 +8,21 @@ Rather than treating sales, stock, and customer debt as isolated records, CashPi
 
 ---
 
+## Screenshots
+
+<div align="center">
+
+| | |
+| :---: | :---: |
+| <a href="a/a1.jpg"><img src="a/a1.jpg" alt="CashPilot app screen 1" width="300"></a> | <a href="a/a2.jpg"><img src="a/a2.jpg" alt="CashPilot app screen 2" width="300"></a> |
+| <a href="a/a3.jpg"><img src="a/a3.jpg" alt="CashPilot app screen 3" width="300"></a> | <a href="a/a4.jpg"><img src="a/a4.jpg" alt="CashPilot app screen 4" width="300"></a> |
+
+*Click any screenshot to view it full size.*
+
+</div>
+
+---
+
 ## Overview
 
 CashPilot is built around a simple principle: **better business decisions start with reliable, connected data.**
